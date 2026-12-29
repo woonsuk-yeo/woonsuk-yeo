@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=180&text=Hello!%20I'm%20Woonsuk%20%F0%9F%91%8B&animation=fadeIn&fontColor=ffffff&fontSize=36&fontAlignY=32)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=800&color=5B7FC7&center=true&vCenter=true&width=560&lines=Computational+Catalysis+%C2%B7+DFT+%C2%B7+MLIP;Activity factor-based+catalyst+screening;Automating+research+with+AI+agents)](https://github.com/woonsuk-yeo)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=800&color=5B7FC7&center=true&vCenter=true&width=560&lines=Computational+Catalysis+%C2%B7+DFT+%C2%B7+MLIP;Activity+factor-based+catalyst+screening;Automating+research+with+AI+agents)](https://github.com/woonsuk-yeo)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=AMFQaN8AAAAJ)
 
